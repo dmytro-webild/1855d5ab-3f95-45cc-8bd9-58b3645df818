@@ -74,6 +74,7 @@ export default function LandingPage() {
           imageAlt="FGA Growth Team Collaboration"
           useInvertedBackground={false}
           mediaAnimation="slide-up"
+          metricsAnimation="slide-up"
         />
       </div>
 
